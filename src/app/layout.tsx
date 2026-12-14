@@ -4,6 +4,7 @@ import '@fontsource-variable/geist-mono'
 import './globals.css'
 import Header from '@/components/header'
 import Footer from '@/components/footer'
+import CookieNotice from '@/components/cookie-notice'
 
 export const metadata = {
   metadataBase: new URL('https://www.tunatasmaz.com'),
@@ -53,15 +54,17 @@ export default function RootLayout({
     <html lang="tr" suppressHydrationWarning>
       <head>
         {/* Google tag (gtag.js) */}
-        <script async src="https://www.googletagmanager.com/gtag/js?id=G-5EVD4JYW81" />
         <script
           dangerouslySetInnerHTML={{
             __html: `window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
+gtag('consent', 'default', { analytics_storage: 'denied', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', wait_for_update: 500 });
+try { if (localStorage.getItem('tt-consent') === 'granted') gtag('consent', 'update', { analytics_storage: 'granted' }); } catch (e) {}
 gtag('js', new Date());
 gtag('config', 'G-5EVD4JYW81');`,
           }}
         />
+        <script async src="https://www.googletagmanager.com/gtag/js?id=G-5EVD4JYW81" />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
@@ -89,6 +92,7 @@ gtag('config', 'G-5EVD4JYW81');`,
           {children}
         </main>
         <Footer />
+        <CookieNotice />
       </body>
     </html>
   )

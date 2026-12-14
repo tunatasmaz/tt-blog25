@@ -2,12 +2,13 @@
 
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
+import { BARE_PATHS } from '@/lib/site'
 
 export default function Footer() {
   const pathname = usePathname()
   const currentYear = new Date().getFullYear()
   // Ana sayfada sosyal linkler künyede; footer gizli
-  if (pathname === '/') return null
+  if (BARE_PATHS.includes(pathname)) return null
 
   return (
     <footer className="w-full border-t border-gray-100 py-6 mt-6 md:mt-12 bg-gray-50/50">

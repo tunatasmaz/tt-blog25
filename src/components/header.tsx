@@ -2,6 +2,7 @@
 
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
+import { BARE_PATHS } from '@/lib/site'
 import { useState, useEffect } from 'react'
 
 const navigation = [
@@ -29,7 +30,7 @@ export default function Header() {
   }, [isMenuOpen])
 
   // Ana sayfa (yol haritası) kendi künyesini taşıyor; menü orada gizli
-  if (pathname === '/') return null
+  if (BARE_PATHS.includes(pathname)) return null
 
   return (
     <div className="relative z-50 border-b border-gray-200">
