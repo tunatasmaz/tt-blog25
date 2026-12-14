@@ -28,6 +28,9 @@ export default function Header() {
     }
   }, [isMenuOpen])
 
+  // Ana sayfa (yol haritası) kendi künyesini taşıyor; menü orada gizli
+  if (pathname === '/') return null
+
   return (
     <div className="relative z-50 border-b border-gray-200">
       <div className="max-w-5xl mx-auto px-6 sm:px-4 flex justify-between items-center h-16">

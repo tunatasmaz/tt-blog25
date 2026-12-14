@@ -12,6 +12,7 @@ const nextConfig = {
   async redirects() {
     return [
       { source: '/hakkimda', destination: '/', permanent: true },
+      { source: '/index2', destination: '/', permanent: true },
     ]
   },
   typescript: {

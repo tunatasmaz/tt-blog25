@@ -1,10 +1,14 @@
+import '@fontsource-variable/geist'
+import '@fontsource-variable/geist/wght-italic.css'
+import '@fontsource-variable/geist-mono'
 import './globals.css'
 import Header from '@/components/header'
 import Footer from '@/components/footer'
 
 export const metadata = {
-  title: 'Tuna Taşmaz | Portfolio',
-  description: 'Product Designer Portfolio',
+  metadataBase: new URL('https://www.tunatasmaz.com'),
+  title: 'Tuna Taşmaz · Girişimci',
+  description: 'Girişimci. iz, connect:list, hi:lumi, Kepp, Synora Games ve Oyuppi’nin kurucu ortağı.',
   verification: {
     google: 'rBbPEmXXfBoWbbJKfzQUGfZ71mjYK15oxQ5zqxxqnIg',
   },
@@ -17,16 +21,16 @@ export const metadata = {
     ]
   },
   openGraph: {
-    title: 'Tuna Taşmaz | Portfolio',
-    description: 'Product Designer Portfolio',
-    url: 'https://tunatasmaz.com',
+    title: 'Tuna Taşmaz · Girişimci',
+    description: 'Girişimci. iz, connect:list, hi:lumi, Kepp, Synora Games ve Oyuppi’nin kurucu ortağı.',
+    url: 'https://www.tunatasmaz.com',
     siteName: 'Tuna Taşmaz',
     images: [
       {
         url: '/image/og-image.jpg',
         width: 1200,
         height: 630,
-        alt: 'Tuna Taşmaz Portfolio',
+        alt: 'Tuna Taşmaz',
       },
     ],
     locale: 'tr_TR',
@@ -34,8 +38,8 @@ export const metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Tuna Taşmaz | Portfolio',
-    description: 'Product Designer Portfolio',
+    title: 'Tuna Taşmaz · Girişimci',
+    description: 'Girişimci. iz, connect:list, hi:lumi, Kepp, Synora Games ve Oyuppi’nin kurucu ortağı.',
     images: ['/image/og-image.jpg'],
   },
 }
@@ -67,12 +71,14 @@ gtag('config', 'G-5EVD4JYW81');`,
               name: 'Tuna Taşmaz',
               url: 'https://tunatasmaz.com',
               sameAs: [
+                'https://instagram.com/tunatasmaz',
                 'https://twitter.com/tunatasmaz',
-                'https://linkedin.com/in/tunatasmaz'
+                'https://linkedin.com/in/tunatasmaz',
+                'https://unsplash.com/@tunatasmaz'
               ],
-              jobTitle: 'Product Designer',
-              description: 'Ürün tasarımcısı ve UX/UI uzmanı',
-              knowsAbout: ['UI Design', 'UX Design', 'Product Design', 'User Research']
+              jobTitle: 'Girişimci',
+              description: 'Girişimci; iz ve Connectlist başta olmak üzere altı ürünün kurucu ortağı.',
+              knowsAbout: ['Girişimcilik', 'Ürün Tasarımı', 'Proje Yönetimi', 'Mobil Uygulama']
             })
           }}
         />
